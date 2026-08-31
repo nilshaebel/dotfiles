@@ -210,7 +210,8 @@ alias rc='bin/rails console'
 alias rs='bin/rails s'
 
 
-alias download='yt-dlp --config-location="~/.config/yt-dlp/config"'
+#alias download='yt-dlp --config-location="~/.config/yt-dlp/config"'
+alias download='yt-dlp -f "bv*+ba/best" --embed-metadata --embed-thumbnail --embed-subs --sub-langs "en.*,de.*" --write-description --write-info-json --write-thumbnail --add-metadata'
 
 
 # set default directory
