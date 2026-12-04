@@ -145,6 +145,7 @@ setopt histignorespace
 
 # Initialize rbenv
 eval "$(rbenv init - zsh)"
+#eval "$(~/.rbenv/bin/rbenv init - zsh)"
 
 # Initialize nvs
 export NVS_HOME="$HOME/.nvs"
